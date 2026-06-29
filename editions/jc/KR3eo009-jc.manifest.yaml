@@ -1,0 +1,206 @@
+canonical_identifier: bkk:krp/KR3eo009/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eo009/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 厚生訓纂
+  identifiers:
+    krp: KR3eo009
+  tags:
+    kr-categories: KR3eo
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eo009.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eo009_000-jc.yaml, hash: 'sha256:d8e7064c8b50c23e3f32f21274844388f5cd3f56ce2c59fb7118b6efa8fa15aa'}
+  - {seq: 1, filename: KR3eo009_001-jc.yaml, hash: 'sha256:64aac6bd49afcf0ebe44fe9939933052d2e75befbe3c6c69b03384672a2a0124'}
+  - {seq: 2, filename: KR3eo009_002-jc.yaml, hash: 'sha256:fb1975ac0c28e28d76baf7cecbc40990d4962764d78f2ad8786ce4bece48ebf8'}
+  - {seq: 3, filename: KR3eo009_003-jc.yaml, hash: 'sha256:585a4e704edeb16809bb4dd8a3cfb176bcd36ff76982ce2104f8db59ff9e3410'}
+  - {seq: 4, filename: KR3eo009_004-jc.yaml, hash: 'sha256:c85aa8666597d524d67dd55f055384ee37844094d1f661b37082cc87d0b54a15'}
+  - {seq: 5, filename: KR3eo009_005-jc.yaml, hash: 'sha256:b95dd4826c2e888e2d1a1d9c2ea0573302dddff4b86c624dec6024419c0ebc22'}
+  - {seq: 6, filename: KR3eo009_006-jc.yaml, hash: 'sha256:ef0cf45f161ac8b32ba9318410376b0f09e09fdff5e86c8197628481ee0d5efc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eo009_000-jc.markers.yaml, hash: 'sha256:9c6192a7f9dea114cacc374dc7a81ae4f2fd13127ed6658483131791b2545429'}
+  - {seq: 1, role: markers, filename: assets/KR3eo009_001-jc.markers.yaml, hash: 'sha256:4e1fd1fc0fcbeb9b1a23ba36d77d3a1769d90122a9aab1c67c4543355e783591'}
+  - {seq: 2, role: markers, filename: assets/KR3eo009_002-jc.markers.yaml, hash: 'sha256:8228f7131a8a5f44cbd760d6604ef759e43972920870337e24454b11868e9b16'}
+  - {seq: 3, role: markers, filename: assets/KR3eo009_003-jc.markers.yaml, hash: 'sha256:1e3912ed7be05d31f3f3298669bcc341652e4a080ef152293cfadfa4d1689efc'}
+  - {seq: 4, role: markers, filename: assets/KR3eo009_004-jc.markers.yaml, hash: 'sha256:728697fe7452e69d2e8eca4f7c3b2b14ac0f3e385160e22c9390ae6317a4bcb9'}
+  - {seq: 5, role: markers, filename: assets/KR3eo009_005-jc.markers.yaml, hash: 'sha256:8dcd59baede986605a4a2097f31f2c6f8844e19bfd22524e73128b57f3e220ac'}
+  - {seq: 6, role: markers, filename: assets/KR3eo009_006-jc.markers.yaml, hash: 'sha256:005825252b09b4310b5394d7937a3be1f8f5cfa67843fd2d2aeaf789943f3cc5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eo009_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 281
+  label: 引
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eo009_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 2701
+  label: 卷之一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eo009_jc_001-d3d2
+    span:
+    - body
+    - 3
+    - 2701
+  label: 育嬰附產忌
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eo009_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 4990
+  label: 卷之二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eo009_jc_002-d4d2
+    span:
+    - body
+    - 3
+    - 4402
+  label: 飲食附諸忌
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eo009_jc_002-d4d3
+    span:
+    - body
+    - 4402
+    - 4990
+  label: 附諸忌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eo009_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 3949
+  label: 卷之三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eo009_jc_003-d5d2
+    span:
+    - body
+    - 3
+    - 2545
+  label: 起居附諸忌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eo009_jc_003-d5d3
+    span:
+    - body
+    - 2545
+    - 3949
+  label: 御情
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eo009_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 4516
+  label: 卷之四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3eo009_jc_004-d6d2
+    span:
+    - body
+    - 3
+    - 1759
+  label: 處己
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eo009_jc_004-d6d3
+    span:
+    - body
+    - 1759
+    - 4516
+  label: 睦親
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eo009_jc_005-d7.h1s1
+    span:
+    - body
+    - 0
+    - 3775
+  label: 卷之五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3eo009_jc_005-d7d2
+    span:
+    - body
+    - 3
+    - 3775
+  label: 治家
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eo009_jc_006-d8.h1s1
+    span:
+    - body
+    - 0
+    - 5176
+  label: 卷之六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3eo009_jc_006-d8d2
+    span:
+    - body
+    - 3
+    - 2335
+  label: 養老
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eo009_jc_006-d8d3
+    span:
+    - body
+    - 2335
+    - 5176
+  label: 法言
+  type: section
+  level: 2
+hash: sha256:4bf72caa83a7d3645628df5a64356e9493bd5fa0bf5071cc7c0703191f74d697
